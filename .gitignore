@@ -1,0 +1,8 @@
+.env
+node_modules/
+*.sqlite
+*.db
+workspaces/
+runs/
+*.csv
+*.json.bak
